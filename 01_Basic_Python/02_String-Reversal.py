@@ -1,6 +1,5 @@
 string = input("Enter a string: ")
 l = list(string)
 l.reverse()
-print(l)
 reversed_string = ''.join(l)
 print("Reversed string:", reversed_string)
