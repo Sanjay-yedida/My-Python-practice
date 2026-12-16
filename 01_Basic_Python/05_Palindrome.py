@@ -1,4 +1,4 @@
-# These 4 are some examples of palindrome codes. 
+# These 4 codes are some methods to check for palindromes.
 # A palindrome is a word, phrase, number, or other sequence of characters that reads the same forward and backward.
 
 # Method 1: Using string slicing
